@@ -6,12 +6,12 @@
 # used twice (coroutines, media3, material3, Room) can no longer drift apart.
 
 [versions]
-agp = "9.5.1"
+agp = "9.5.3"
 kotlin = "2.4.21"
 ksp = "2.3.13"
 room = "2.8.5"
 baselineprofile = "1.5.0"
-oboe = "1.11.0"
+oboe = "1.11.2"
 mlkit-translate = "17.0.3"
 mlkit-language-id = "17.0.6"
 compose-bom = "2026.09.00"
